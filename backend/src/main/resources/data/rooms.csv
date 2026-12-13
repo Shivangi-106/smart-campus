@@ -1,0 +1,14 @@
+name,type,capacity,active
+Room 101,CLASSROOM,70,true
+Room 102,CLASSROOM,70,true
+Room 103,CLASSROOM,70,true
+Room 104,CLASSROOM,70,true
+Room 105,CLASSROOM,70,true
+Room 201,CLASSROOM,65,true
+Room 202,CLASSROOM,65,true
+Room 203,CLASSROOM,65,true
+Room 204,CLASSROOM,40,true
+Lab 1,LAB,35,true
+Lab 2,LAB,35,true
+Lab 3,LAB,35,true
+Lab 4,LAB,35,true
