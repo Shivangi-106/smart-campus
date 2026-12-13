@@ -1,0 +1,16 @@
+# Java / Maven
+target/
+*.class
+*.log
+
+# Node / React
+node_modules/
+dist/
+
+# IDE
+.idea/
+*.iml
+
+# Secrets (never commit)
+backend/src/main/resources/local-secrets.properties
+.env
